@@ -1,0 +1,8 @@
+# Ignore Python's temporary cache
+__pycache__/
+
+# Ignore our trained model file (it's big and changes often)
+model.pkl 
+
+# Ignore Conda environment files
+.conda/
